@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MS Tech Solutions</title>
+
+  <style>
+    body {margin:0;font-family:Arial, sans-serif;background:#0f172a;color:white}
+    header {padding:20px;text-align:center;background:#020617}
+    h1 {margin:10px 0;font-size:32px}
+    nav {margin-top:10px}
+    nav a {color:#38bdf8;margin:0 10px;text-decoration:none}
+
+    .hero {padding:60px;text-align:center}
+    .btn {background:#38bdf8;color:black;padding:12px 25px;border:none;border-radius:8px;cursor:pointer}
+
+    .section {padding:40px;text-align:center}
+
+    .card-container {
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      flex-wrap:wrap;
+      margin-top:20px;
+    }
+
+    .card {
+      background:#1e293b;
+      padding:20px;
+      border-radius:12px;
+      width:250px;
+      transition:0.3s;
+    }
+
+    .card:hover {
+      transform:translateY(-5px);
+      background:#334155;
+    }
+
+    footer {background:#020617;padding:20px;text-align:center}
+    img.logo {width:160px;margin-bottom:10px}
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      border-radius: 50%;
+      width: 65px;
+      height: 65px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      z-index: 9999;
+    }
+
+    .whatsapp-float img {
+      width: 35px;
+    }
+
+    iframe {border:0;width:100%;height:300px;border-radius:10px}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" class="logo" alt="Logo">
+  <h1>MS Tech Solutions</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Your Trusted Computer Service Partner</h2>
+  <p>Repair | Software | Networking</p>
+
+  <a href="tel:+919097079937">
+    <button class="btn">Call Now</button>
+  </a>
+
+  <a href="https://wa.me/918521794523?text=Hello%2C%20I%20need%20service" target="_blank">
+    <button class="btn" style="background:#25D366;color:white;margin-left:10px">WhatsApp</button>
+  </a>
+</div>
+
+<!-- SERVICES -->
+<div id="services" class="section">
+  <h2>Our Services</h2>
+
+ <div class="card-container">
+  <a href="computer-repair.html" style="text-decoration:none;color:white">
+    <div class="card">Computer Repair</div>
+  </a>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section">
+  <h2>Contact Us</h2>
+
+  <p>
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" width="18"> 
+    8521794523
+  </p>
+
+  <p>
+    <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" width="18"> 
+    9097079937
+  </p>
+
+  <h3>Our Location</h3>
+  <iframe src="https://www.google.com/maps?q=Gaya,Bihar&output=embed"></iframe>
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+  <h2>About Us</h2>
+
+  <p style="max-width:800px;margin:auto;line-height:1.6;color:#cbd5f5;">
+    MS Tech Solutions ek trusted computer service provider hai jo fast aur reliable services deta hai. 
+    Hum repair, software installation aur computer parts provide karte hain.
+  </p>
+
+  <div class="card-container">
+    <div class="card">✔ Fast Service</div>
+    <div class="card">✔ Affordable Price</div>
+    <div class="card">✔ Trusted Support</div>
+    <div class="card">✔ Quality Work</div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 MS Tech Solutions</p>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/918521794523?text=Hello%2C%20I%20need%20service" class="whatsapp-float" target="_blank">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+</a>
+
+</body>
+</html>
